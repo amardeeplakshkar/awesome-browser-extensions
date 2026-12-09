@@ -2,7 +2,7 @@
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-blue.svg)](https://github.com/amardeeplakshkar/awesome-browser-extensions/pulls)
 [![License: CC0](https://img.shields.io/badge/license-CC0-lightgrey.svg)](https://creativecommons.org/publicdomain/zero/1.0/)
-[![Entries](https://img.shields.io/badge/entries-25-orange.svg)]()
+[![Entries](https://img.shields.io/badge/entries-26-orange.svg)]()
 
 
 > Browser extensions that are actually useful. Curated, simple, and free to use - one line per entry.
@@ -60,7 +60,7 @@
 | [Vimium](https://vimium.github.io/) | Keyboard-only browsing, Vim style |
 | [Wappalyzer](https://wappalyzer.com/) | See any site's tech stack |
 | [Multi-Account Containers](https://addons.mozilla.org/en-US/firefox/addon/multi-account-containers/) | Separate logins in colour-coded tabs |
-
+| [MiroMiro](https://miromiro.app/) | Inspect any site CSS, fonts and colours and download images and SVGs, free forever with no card needed |
 
 ## Contributing
 See CONTRIBUTING.md. The short version: fork this repo, add your entry as one line in the right table, open a pull request. Rules: the extension must be free, popular, and actually useful. No trial-only extensions. One entry per extension.
