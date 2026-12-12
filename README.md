@@ -2,7 +2,7 @@
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-blue.svg)](https://github.com/amardeeplakshkar/awesome-browser-extensions/pulls)
 [![License: CC0](https://img.shields.io/badge/license-CC0-lightgrey.svg)](https://creativecommons.org/publicdomain/zero/1.0/)
-[![Entries](https://img.shields.io/badge/entries-29-orange.svg)]()
+[![Entries](https://img.shields.io/badge/entries-30-orange.svg)]()
 
 
 > Browser extensions that are actually useful. Curated, simple, and free to use - one line per entry.
@@ -31,6 +31,7 @@
 | [ClearURLs](https://github.com/ClearURLs/Addon) | Strips tracking parameters from URLs |
 | [Cookie Away](https://www.cookieaway.com/) | Rejects cookie banners for you, free and open source |
 | [HackMeteo](https://hackmeteo.com/en/extension/) | Green, orange or red safety light on every site, free with no account |
+| [HARD](https://addons.mozilla.org/en-US/firefox/addon/hard/) | Free extension that stops fake sign-in and phishing pages before they load and checks pages locally |
 
 
 ## Productivity
