@@ -63,6 +63,7 @@
 | [Wappalyzer](https://wappalyzer.com/) | See any site's tech stack |
 | [Multi-Account Containers](https://addons.mozilla.org/en-US/firefox/addon/multi-account-containers/) | Separate logins in colour-coded tabs |
 | [MiroMiro](https://miromiro.app/) | Inspect any site CSS, fonts and colours and download images and SVGs, free forever with no card needed |
+| [TransposeAny](https://www.transposeany.com) | Change key, slow down, see live chords and loop on the beat for songs on YouTube, Instagram Reels and Spotify web; free |
 
 ## Contributing
 See CONTRIBUTING.md. The short version: fork this repo, add your entry as one line in the right table, open a pull request. Rules: the extension must be free, popular, and actually useful. No trial-only extensions. One entry per extension.
