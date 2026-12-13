@@ -2,7 +2,7 @@
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-blue.svg)](https://github.com/amardeeplakshkar/awesome-browser-extensions/pulls)
 [![License: CC0](https://img.shields.io/badge/license-CC0-lightgrey.svg)](https://creativecommons.org/publicdomain/zero/1.0/)
-[![Entries](https://img.shields.io/badge/entries-30-orange.svg)]()
+[![Entries](https://img.shields.io/badge/entries-31-orange.svg)]()
 
 
 > Browser extensions that are actually useful. Curated, simple, and free to use - one line per entry.
@@ -52,7 +52,7 @@
 | [Bookmark Buddy](https://chromewebstore.google.com/detail/bookmark-buddy/feljopjckadjhgiaaigapblafbibjkji) | Chrome extension that tidies bookmarks into folders with an on-device Gemma model, no accounts or tracking |
 | [Ripply Notes](https://ripplynotes.com/) | Chrome extension for sticky notes and highlights on ChatGPT, Claude and Gemini chats, free with no account needed |
 | [Markdown Web Clipper](https://markdownwebclipper.com) | Save any page as clean Markdown for Obsidian and notes, free and open source |
-
+| [Free Game Claimer](https://github.com/spin311/epic-free-games-claim) | Free open-source Chrome and Firefox extension that claims free games from Epic, Steam, GOG, IndieGala and Prime Gaming for you |
 
 ## Developers and YouTube
 
