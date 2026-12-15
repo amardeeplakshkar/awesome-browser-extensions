@@ -2,7 +2,7 @@
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-blue.svg)](https://github.com/amardeeplakshkar/awesome-browser-extensions/pulls)
 [![License: CC0](https://img.shields.io/badge/license-CC0-lightgrey.svg)](https://creativecommons.org/publicdomain/zero/1.0/)
-[![Entries](https://img.shields.io/badge/entries-32-orange.svg)]()
+[![Entries](https://img.shields.io/badge/entries-34-orange.svg)]()
 
 
 > Browser extensions that are actually useful. Curated, simple, and free to use - one line per entry.
@@ -32,6 +32,7 @@
 | [Cookie Away](https://www.cookieaway.com/) | Rejects cookie banners for you, free and open source |
 | [HackMeteo](https://hackmeteo.com/en/extension/) | Green, orange or red safety light on every site, free with no account |
 | [HARD](https://addons.mozilla.org/en-US/firefox/addon/hard/) | Free extension that stops fake sign-in and phishing pages before they load and checks pages locally |
+| [Just the Links](https://www.eff.org/deeplinks/2026/12/just-links-giving-you-control-over-ai-overviews) | Free open-source EFF extension that blocks AI Overviews on Google and Bing |
 
 
 ## Productivity
@@ -54,6 +55,7 @@
 | [Markdown Web Clipper](https://markdownwebclipper.com) | Save any page as clean Markdown for Obsidian and notes, free and open source |
 | [Free Game Claimer](https://github.com/spin311/epic-free-games-claim) | Free open-source Chrome and Firefox extension that claims free games from Epic, Steam, GOG, IndieGala and Prime Gaming for you |
 | [ForwardTree](https://github.com/1vcian/ForwardTree) | Forward button that remembers every history branch, free and open source on Chrome and Firefox |
+| [Markdrop](https://markdrop.krayr.io/) | Free Chrome side panel for clean Markdown, screenshots, tab recording and images, no account |
 
 ## Developers and YouTube
 
