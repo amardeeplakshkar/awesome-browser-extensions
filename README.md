@@ -2,19 +2,19 @@
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-blue.svg)](https://github.com/amardeeplakshkar/awesome-browser-extensions/pulls)
 [![License: CC0](https://img.shields.io/badge/license-CC0-lightgrey.svg)](https://creativecommons.org/publicdomain/zero/1.0/)
-[![Entries](https://img.shields.io/badge/entries-34-orange.svg)]()
+[![Entries](https://img.shields.io/badge/entries-35-orange.svg)]()
 
 
-> Best browser extensions: 34 useful Chrome and Firefox extensions for privacy, productivity, developers and YouTube - ad blockers, dark mode, tab managers and more. Curated, simple, and free to use - one line per entry, verified before listing.
+> Best browser extensions: 35 useful Chrome and Firefox extensions for privacy, productivity, developers and YouTube - ad blockers, dark mode, tab managers and more. Curated, simple, and free to use - one line per entry, verified before listing.
 
 
 ## Why This List
-"What extensions do you use?" is asked constantly on Reddit and X. A short, opinionated list of 34 extensions - not 300 entries - gets saved and reshared. Dead simple to maintain.
+"What extensions do you use?" is asked constantly on Reddit and X. A short, opinionated list of 35 extensions - not 300 entries - gets saved and reshared. Dead simple to maintain.
 
 
 ## Contents
 - [Privacy and Safety](#privacy-and-safety) - 10 extensions for ad blocking, privacy and safe browsing
-- [Productivity](#productivity) - 18 extensions for tabs, notes, writing and focus
+- [Productivity](#productivity) - 19 extensions for tabs, notes, writing and focus
 - [Developers and YouTube](#developers-and-youtube) - 6 extensions for developers and YouTube
 - [Related Lists](#related-lists)
 - [Contributing](#contributing)
@@ -57,6 +57,7 @@
 | [Free Game Claimer](https://github.com/spin311/epic-free-games-claim) | Free open-source Chrome and Firefox extension that claims free games from Epic, Steam, GOG, IndieGala and Prime Gaming for you |
 | [ForwardTree](https://github.com/1vcian/ForwardTree) | Forward button that remembers every history branch, free and open source on Chrome and Firefox |
 | [Markdrop](https://markdrop.krayr.io/) | Free Chrome side panel for clean Markdown, screenshots, tab recording and images, no account |
+| [Auto Tab Refresher](https://addons.mozilla.org/en-US/firefox/addon/auto-tab-refresh-by-the7tiers/) | Free Chrome and Firefox extension that reloads any tab on a timer or at set times, no account or tracking |
 
 ## Developers and YouTube
 
