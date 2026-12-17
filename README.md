@@ -4,10 +4,13 @@
 [![License: CC0](https://img.shields.io/badge/license-CC0-lightgrey.svg)](https://creativecommons.org/publicdomain/zero/1.0/)
 [![Entries](https://img.shields.io/badge/entries-37-orange.svg)]()
 
+
 > Best browser extensions: 37 useful Chrome and Firefox extensions for privacy, productivity, developers and YouTube - ad blockers, dark mode, tab managers and more. Curated, simple, and free to use - one line per entry, verified before listing.
+
 
 ## Why This List
 "What extensions do you use?" is asked constantly on Reddit and X. A short, opinionated list of 37 extensions - not 300 entries - gets saved and reshared. Dead simple to maintain.
+
 
 ## Contents
 - [Privacy and Safety](#privacy-and-safety) - 10 extensions for ad blocking, privacy and safe browsing
@@ -16,6 +19,7 @@
 - [Related Lists](#related-lists)
 - [Contributing](#contributing)
 - [License](#license)
+
 
 ## Privacy and Safety
 | Extension | What it does |
@@ -30,6 +34,7 @@
 | [HackMeteo](https://hackmeteo.com/en/extension/) | Green, orange or red safety light on every site, free with no account |
 | [HARD](https://addons.mozilla.org/en-US/firefox/addon/hard/) | Free extension that stops fake sign-in and phishing pages before they load and checks pages locally |
 | [Just the Links](https://www.eff.org/deeplinks/2026/12/just-links-giving-you-control-over-ai-overviews) | Free open-source EFF extension that blocks AI Overviews on Google and Bing |
+
 
 ## Productivity
 | Extension | What it does |
@@ -55,6 +60,7 @@
 | [Auto Tab Refresher](https://addons.mozilla.org/en-US/firefox/addon/auto-tab-refresh-by-the7tiers/) | Free Chrome and Firefox extension that reloads any tab on a timer or at set times, no account or tracking |
 | [DockFeed](https://dockfeed.app) | Free side-panel RSS reader with no account, no tracking and no backend, 3 sources free |
 | [Zotero Connector](https://www.zotero.org/download/) | Save articles, PDFs and web pages to Zotero with one click, free and open source |
+
 
 ## Developers and YouTube
 
@@ -82,6 +88,7 @@
 
 ## Contributing
 See CONTRIBUTING.md. The short version: fork this repo, add your entry as one line in the right table, open a pull request. Rules: the extension must be free, popular, and actually useful. No trial-only extensions. One entry per extension.
+
 
 ## License
 [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) - public domain. Use freely, no attribution required.
