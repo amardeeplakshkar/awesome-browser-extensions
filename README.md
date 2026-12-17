@@ -61,8 +61,8 @@
 | [DockFeed](https://dockfeed.app) | Free side-panel RSS reader with no account, no tracking and no backend, 3 sources free |
 | [Zotero Connector](https://www.zotero.org/download/) | Save articles, PDFs and web pages to Zotero with one click, free and open source |
 
-
 ## Developers and YouTube
+
 
 | Extension | What it does |
 | --- | --- |
