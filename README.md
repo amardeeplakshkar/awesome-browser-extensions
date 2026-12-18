@@ -60,6 +60,7 @@
 | [Auto Tab Refresher](https://addons.mozilla.org/en-US/firefox/addon/auto-tab-refresh-by-the7tiers/) | Free Chrome and Firefox extension that reloads any tab on a timer or at set times, no account or tracking |
 | [DockFeed](https://dockfeed.app) | Free side-panel RSS reader with no account, no tracking and no backend, 3 sources free |
 | [Zotero Connector](https://www.zotero.org/download/) | Save articles, PDFs and web pages to Zotero with one click, free and open source |
+| [Stackboard](https://getstackboard.com) | Free new tab that turns your Chrome bookmarks into spaces and stacks and saves all open tabs in one click, open source with no account |
 
 ## Developers and YouTube
 
