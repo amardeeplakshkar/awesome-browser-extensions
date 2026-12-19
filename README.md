@@ -2,18 +2,18 @@
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-blue.svg)](https://github.com/amardeeplakshkar/awesome-browser-extensions/pulls)
 [![License: CC0](https://img.shields.io/badge/license-CC0-lightgrey.svg)](https://creativecommons.org/publicdomain/zero/1.0/)
-[![Entries](https://img.shields.io/badge/entries-38-orange.svg)]()
+[![Entries](https://img.shields.io/badge/entries-39-orange.svg)]()
 
 
-> Best browser extensions: 38 useful Chrome and Firefox extensions for privacy, productivity, developers and YouTube - ad blockers, dark mode, tab managers and more. Curated, simple, and free to use - one line per entry, verified before listing.
+> Best browser extensions: 39 useful Chrome and Firefox extensions for privacy, productivity, developers and YouTube - ad blockers, dark mode, tab managers and more. Curated, simple, and free to use - one line per entry, verified before listing.
 
 
 ## Why This List
-"What extensions do you use?" is asked constantly on Reddit and X. A short, opinionated list of 38 extensions - not 300 entries - gets saved and reshared. Dead simple to maintain.
+"What extensions do you use?" is asked constantly on Reddit and X. A short, opinionated list of 39 extensions - not 300 entries - gets saved and reshared. Dead simple to maintain.
 
 
 ## Contents
-- [Privacy and Safety](#privacy-and-safety) - 10 extensions for ad blocking, privacy and safe browsing
+- [Privacy and Safety](#privacy-and-safety) - 11 extensions for ad blocking, privacy and safe browsing
 - [Productivity](#productivity) - 22 extensions for tabs, notes, writing and focus
 - [Developers and YouTube](#developers-and-youtube) - 6 extensions for developers and YouTube
 - [Related Lists](#related-lists)
@@ -34,6 +34,7 @@
 | [HackMeteo](https://hackmeteo.com/en/extension/) | Green, orange or red safety light on every site, free with no account |
 | [HARD](https://addons.mozilla.org/en-US/firefox/addon/hard/) | Free extension that stops fake sign-in and phishing pages before they load and checks pages locally |
 | [Just the Links](https://www.eff.org/deeplinks/2026/12/just-links-giving-you-control-over-ai-overviews) | Free open-source EFF extension that blocks AI Overviews on Google and Bing |
+| [Digital Shield](https://chromewebstore.google.com/detail/digital-shield-tab-suspen/pkonihncnkmbejhhjadaognganhinnhc) | Suspend idle tabs to free RAM, block trackers and flag data breaches, free with no sign-up |
 
 
 ## Productivity
