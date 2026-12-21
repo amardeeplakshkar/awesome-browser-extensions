@@ -2,18 +2,18 @@
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-blue.svg)](https://github.com/amardeeplakshkar/awesome-browser-extensions/pulls)
 [![License: CC0](https://img.shields.io/badge/license-CC0-lightgrey.svg)](https://creativecommons.org/publicdomain/zero/1.0/)
-[![Entries](https://img.shields.io/badge/entries-41-orange.svg)]()
+[![Entries](https://img.shields.io/badge/entries-44-orange.svg)]()
 
 
-> Best browser extensions: 41 useful Chrome and Firefox extensions for privacy, productivity, developers and YouTube - ad blockers, dark mode, tab managers and more. Curated, simple, and free to use - one line per entry, verified before listing.
+> Best browser extensions: 44 useful Chrome and Firefox extensions for privacy, productivity, developers and YouTube - ad blockers, dark mode, tab managers and more. Curated, simple, and free to use - one line per entry, verified before listing.
 
 
 ## Why This List
-"What extensions do you use?" is asked constantly on Reddit and X. A short, opinionated list of 41 extensions - not 300 entries - gets saved and reshared. Dead simple to maintain.
+"What extensions do you use?" is asked constantly on Reddit and X. A short, opinionated list of 44 extensions - not 300 entries - gets saved and reshared. Dead simple to maintain.
 
 
 ## Contents
-- [Privacy and Safety](#privacy-and-safety) - 11 extensions for ad blocking, privacy and safe browsing
+- [Privacy and Safety](#privacy-and-safety) - 14 extensions for ad blocking, privacy and safe browsing
 - [Productivity](#productivity) - 23 extensions for tabs, notes, writing and focus
 - [Developers and YouTube](#developers-and-youtube) - 7 extensions for developers and YouTube
 - [Related Lists](#related-lists)
@@ -35,6 +35,9 @@
 | [HARD](https://addons.mozilla.org/en-US/firefox/addon/hard/) | Free extension that stops fake sign-in and phishing pages before they load and checks pages locally |
 | [Just the Links](https://www.eff.org/deeplinks/2026/12/just-links-giving-you-control-over-ai-overviews) | Free open-source EFF extension that blocks AI Overviews on Google and Bing |
 | [Digital Shield](https://chromewebstore.google.com/detail/digital-shield-tab-suspen/pkonihncnkmbejhhjadaognganhinnhc) | Suspend idle tabs to free RAM, block trackers and flag data breaches, free with no sign-up |
+| [ClearCart](https://clearcart.org/) | Free Chrome, Firefox and Edge extension that hides fake-brand junk listings on Amazon and Walmart search, with the reason shown |
+| [BlurPaste](https://chromewebstore.google.com/detail/hlndkjeilndhjaiklghkkohplbijoijm) | Free Chrome extension that blurs sensitive parts of a page on calls and masks names, emails and API keys locally before pasting into AI chats |
+| [PageVeil](https://pageveil.net/) | Free Chrome, Edge and Firefox extension that blurs, hides or replaces sensitive data on live pages before screen shares and recordings |
 
 
 ## Productivity
