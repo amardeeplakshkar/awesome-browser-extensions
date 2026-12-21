@@ -66,6 +66,7 @@
 | [Zotero Connector](https://www.zotero.org/download/) | Save articles, PDFs and web pages to Zotero with one click, free and open source |
 | [Stackboard](https://getstackboard.com) | Free new tab that turns your Chrome bookmarks into spaces and stacks and saves all open tabs in one click, open source with no account |
 | [Visual Timer for Google Slides](https://visualtimer.org/google-slides-timer/) | Free Chrome extension that embeds a live visual countdown timer directly inside Google Slides presentations, no account needed |
+| [ReMynd](https://remyndai.com) | Desktop app that gives your computer local photographic memory for you and your AI agents; works with Claude Code, Codex, or any MCP agent on the free plan. |
 
 ## Developers and YouTube
 
