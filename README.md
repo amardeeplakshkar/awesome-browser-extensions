@@ -2,19 +2,19 @@
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-blue.svg)](https://github.com/amardeeplakshkar/awesome-browser-extensions/pulls)
 [![License: CC0](https://img.shields.io/badge/license-CC0-lightgrey.svg)](https://creativecommons.org/publicdomain/zero/1.0/)
-[![Entries](https://img.shields.io/badge/entries-44-orange.svg)]()
+[![Entries](https://img.shields.io/badge/entries-45-orange.svg)]()
 
 
-> Best browser extensions: 44 useful Chrome and Firefox extensions for privacy, productivity, developers and YouTube - ad blockers, dark mode, tab managers and more. Curated, simple, and free to use - one line per entry, verified before listing.
+> Best browser extensions: 45 useful Chrome and Firefox extensions for privacy, productivity, developers and YouTube - ad blockers, dark mode, tab managers and more. Curated, simple, and free to use - one line per entry, verified before listing.
 
 
 ## Why This List
-"What extensions do you use?" is asked constantly on Reddit and X. A short, opinionated list of 44 extensions - not 300 entries - gets saved and reshared. Dead simple to maintain.
+"What extensions do you use?" is asked constantly on Reddit and X. A short, opinionated list of 45 extensions - not 300 entries - gets saved and reshared. Dead simple to maintain.
 
 
 ## Contents
 - [Privacy and Safety](#privacy-and-safety) - 14 extensions for ad blocking, privacy and safe browsing
-- [Productivity](#productivity) - 23 extensions for tabs, notes, writing and focus
+- [Productivity](#productivity) - 24 extensions for tabs, notes, writing and focus
 - [Developers and YouTube](#developers-and-youtube) - 7 extensions for developers and YouTube
 - [Related Lists](#related-lists)
 - [Contributing](#contributing)
@@ -66,6 +66,7 @@
 | [Zotero Connector](https://www.zotero.org/download/) | Save articles, PDFs and web pages to Zotero with one click, free and open source |
 | [Stackboard](https://getstackboard.com) | Free new tab that turns your Chrome bookmarks into spaces and stacks and saves all open tabs in one click, open source with no account |
 | [Visual Timer for Google Slides](https://visualtimer.org/google-slides-timer/) | Free Chrome extension that embeds a live visual countdown timer directly inside Google Slides presentations, no account needed |
+| [SessionSnap](https://microsoftedge.microsoft.com/addons/detail/bcikbamcmjeogcpedknmhdhhkjbohpca) | Save and restore tab sessions locally with no account or upload; free tier keeps 14 days of history, one-time Pro (Edge) |
 
 ## Developers and YouTube
 
