@@ -2,19 +2,19 @@
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-blue.svg)](https://github.com/amardeeplakshkar/awesome-browser-extensions/pulls)
 [![License: CC0](https://img.shields.io/badge/license-CC0-lightgrey.svg)](https://creativecommons.org/publicdomain/zero/1.0/)
-[![Entries](https://img.shields.io/badge/entries-48-orange.svg)]()
+[![Entries](https://img.shields.io/badge/entries-51-orange.svg)]()
 
 
-> Best browser extensions: 48 useful Chrome and Firefox extensions for privacy, productivity, developers and YouTube - ad blockers, dark mode, tab managers and more. Curated, simple, and free to use - one line per entry, verified before listing.
+> Best browser extensions: 51 useful Chrome and Firefox extensions for privacy, productivity, developers and YouTube - ad blockers, dark mode, tab managers and more. Curated, simple, and free to use - one line per entry, verified before listing.
 
 
 ## Why This List
-"What extensions do you use?" is asked constantly on Reddit and X. A short, opinionated list of 48 extensions - not 300 entries - gets saved and reshared. Dead simple to maintain.
+"What extensions do you use?" is asked constantly on Reddit and X. A short, opinionated list of 51 extensions - not 300 entries - gets saved and reshared. Dead simple to maintain.
 
 
 ## Contents
 - [Privacy and Safety](#privacy-and-safety) - 14 extensions for ad blocking, privacy and safe browsing
-- [Productivity](#productivity) - 27 extensions for tabs, notes, writing and focus
+- [Productivity](#productivity) - 30 extensions for tabs, notes, writing and focus
 - [Developers and YouTube](#developers-and-youtube) - 7 extensions for developers and YouTube
 - [Related Lists](#related-lists)
 - [Contributing](#contributing)
@@ -70,6 +70,9 @@
 | [Showzlr](https://showzlr.com/) | Record your screen and camera, edit with AI and share a link, free in the browser with a Chrome and Firefox extension |
 | [Full Page Screenshot](https://fullpagescreenshotting.com/) | Free Chrome, Edge and Firefox extension that captures a whole page, with a free editor, no account and no watermark |
 | [FlashType](https://flashtype.app/) | Free text expander for Chrome, no limits and no account |
+| [ApplyWren](https://applywren.com/) | Autofill job applications on Greenhouse, Lever, Ashby and Workday, free Chrome and Firefox extension with no account |
+| [Stashkin](https://stashkin.com/) | Export ChatGPT and Gemini chats to PDF, Word and Markdown, free plan with daily exports and no sign-up |
+| [Dashtab](https://chromewebstore.google.com/detail/dashtab/igkakfogjgeebbfdpogffbcjeminmhic) | Free new-tab dashboard with clock, weather, to-dos and notes, no account, no ads, 10 languages |
 
 ## Developers and YouTube
 
