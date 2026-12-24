@@ -73,6 +73,7 @@
 | [ApplyWren](https://applywren.com/) | Autofill job applications on Greenhouse, Lever, Ashby and Workday, free Chrome and Firefox extension with no account |
 | [Stashkin](https://stashkin.com/) | Export ChatGPT and Gemini chats to PDF, Word and Markdown, free plan with daily exports and no sign-up |
 | [Dashtab](https://chromewebstore.google.com/detail/dashtab/igkakfogjgeebbfdpogffbcjeminmhic) | Free new-tab dashboard with clock, weather, to-dos and notes, no account, no ads, 10 languages |
+| [WordPress Browser Extension](https://addons.mozilla.org/firefox/addon/wordpress-browser-extension/) | Official WordPress extension that puts site shortcuts and dev tools in the toolbar, free and open source |
 
 ## Developers and YouTube
 
@@ -86,7 +87,6 @@
 | [MiroMiro](https://miromiro.app/) | Inspect any site CSS, fonts and colours and download images and SVGs, free forever with no card needed |
 | [TransposeAny](https://www.transposeany.com) | Change key, slow down, see live chords and loop on the beat for songs on YouTube, Instagram Reels and Spotify web; free |
 | [YT Transcript Export](https://microsoftedge.microsoft.com/addons/detail/glplffbabkidmgboinalcdjelenheall) | Export a YouTube video's existing captions as TXT, Markdown, SRT or VTT, locally with no account or upload; free for single videos (Edge) |
-| [WordPress Browser Extension](https://addons.mozilla.org/firefox/addon/wordpress-browser-extension/) | Official WordPress extension that puts site shortcuts and dev tools in the toolbar, free and open source |
 
 ## Related Lists
 
