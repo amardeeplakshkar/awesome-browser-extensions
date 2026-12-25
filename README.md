@@ -2,20 +2,20 @@
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-blue.svg)](https://github.com/amardeeplakshkar/awesome-browser-extensions/pulls)
 [![License: CC0](https://img.shields.io/badge/license-CC0-lightgrey.svg)](https://creativecommons.org/publicdomain/zero/1.0/)
-[![Entries](https://img.shields.io/badge/entries-52-orange.svg)]()
+[![Entries](https://img.shields.io/badge/entries-54-orange.svg)]()
 
 
-> Best browser extensions: 52 useful Chrome and Firefox extensions for privacy, productivity, developers and YouTube - ad blockers, dark mode, tab managers and more. Curated, simple, and free to use - one line per entry, verified before listing.
+> Best browser extensions: 54 useful Chrome and Firefox extensions for privacy, productivity, developers and YouTube - ad blockers, dark mode, tab managers and more. Curated, simple, and free to use - one line per entry, verified before listing.
 
 
 ## Why This List
-"What extensions do you use?" is asked constantly on Reddit and X. A short, opinionated list of 52 extensions - not 300 entries - gets saved and reshared. Dead simple to maintain.
+"What extensions do you use?" is asked constantly on Reddit and X. A short, opinionated list of 54 extensions - not 300 entries - gets saved and reshared. Dead simple to maintain.
 
 
 ## Contents
 - [Privacy and Safety](#privacy-and-safety) - 14 extensions for ad blocking, privacy and safe browsing
-- [Productivity](#productivity) - 31 extensions for tabs, notes, writing and focus
-- [Developers and YouTube](#developers-and-youtube) - 7 extensions for developers and YouTube
+- [Productivity](#productivity) - 32 extensions for tabs, notes, writing and focus
+- [Developers and YouTube](#developers-and-youtube) - 8 extensions for developers and YouTube
 - [Related Lists](#related-lists)
 - [Contributing](#contributing)
 - [License](#license)
@@ -74,6 +74,7 @@
 | [Stashkin](https://stashkin.com/) | Export ChatGPT and Gemini chats to PDF, Word and Markdown, free plan with daily exports and no sign-up |
 | [Dashtab](https://chromewebstore.google.com/detail/dashtab/igkakfogjgeebbfdpogffbcjeminmhic) | Free new-tab dashboard with clock, weather, to-dos and notes, no account, no ads, 10 languages |
 | [WordPress Browser Extension](https://addons.mozilla.org/firefox/addon/wordpress-browser-extension/) | Official WordPress extension that puts site shortcuts and dev tools in the toolbar, free and open source |
+| [Browlytics](https://www.browlytics.site/) | Free browser time tracker that shows where your time goes with local charts, no account, nothing uploaded |
 
 ## Developers and YouTube
 
@@ -87,6 +88,7 @@
 | [MiroMiro](https://miromiro.app/) | Inspect any site CSS, fonts and colours and download images and SVGs, free forever with no card needed |
 | [TransposeAny](https://www.transposeany.com) | Change key, slow down, see live chords and loop on the beat for songs on YouTube, Instagram Reels and Spotify web; free |
 | [YT Transcript Export](https://microsoftedge.microsoft.com/addons/detail/glplffbabkidmgboinalcdjelenheall) | Export a YouTube video's existing captions as TXT, Markdown, SRT or VTT, locally with no account or upload; free for single videos (Edge) |
+| [FilterTube](https://filtertube.in/) | Free YouTube ad blocker and content filter that blocks channels, keywords and Shorts, no account, open source |
 
 ## Related Lists
 
