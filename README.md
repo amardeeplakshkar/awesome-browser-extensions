@@ -2,19 +2,19 @@
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-blue.svg)](https://github.com/amardeeplakshkar/awesome-browser-extensions/pulls)
 [![License: CC0](https://img.shields.io/badge/license-CC0-lightgrey.svg)](https://creativecommons.org/publicdomain/zero/1.0/)
-[![Entries](https://img.shields.io/badge/entries-55-orange.svg)]()
+[![Entries](https://img.shields.io/badge/entries-57-orange.svg)]()
 
 
-> Best browser extensions: 55 useful Chrome and Firefox extensions for privacy, productivity, developers and YouTube - ad blockers, dark mode, tab managers and more. Curated, simple, and free to use - one line per entry, verified before listing.
+> Best browser extensions: 57 useful Chrome and Firefox extensions for privacy, productivity, developers and YouTube - ad blockers, dark mode, tab managers and more. Curated, simple, and free to use - one line per entry, verified before listing.
 
 
 ## Why This List
-"What extensions do you use?" is asked constantly on Reddit and X. A short, opinionated list of 55 extensions - not 300 entries - gets saved and reshared. Dead simple to maintain.
+"What extensions do you use?" is asked constantly on Reddit and X. A short, opinionated list of 57 extensions - not 300 entries - gets saved and reshared. Dead simple to maintain.
 
 
 ## Contents
 - [Privacy and Safety](#privacy-and-safety) - 14 extensions for ad blocking, privacy and safe browsing
-- [Productivity](#productivity) - 33 extensions for tabs, notes, writing and focus
+- [Productivity](#productivity) - 35 extensions for tabs, notes, writing and focus
 - [Developers and YouTube](#developers-and-youtube) - 8 extensions for developers and YouTube
 - [Related Lists](#related-lists)
 - [Contributing](#contributing)
@@ -76,6 +76,8 @@
 | [WordPress Browser Extension](https://addons.mozilla.org/firefox/addon/wordpress-browser-extension/) | Official WordPress extension that puts site shortcuts and dev tools in the toolbar, free and open source |
 | [Browlytics](https://www.browlytics.site/) | Free browser time tracker that shows where your time goes with local charts, no account, nothing uploaded |
 | [Browsevo](https://browsevo.com/) | Free Chrome extension that saves tabs and windows into workspaces with notes and tasks and restores them later, no account needed |
+| [Shiye](https://shiye.app/en/) | Free open-source Chrome extension that full-text searches pages you saved, all stored locally with no account |
+| [BlockDistraction](https://blockdistraction.com/) | Block distracting sites with 10 free rules, Strict Mode and 25-minute focus sessions, no account |
 
 ## Developers and YouTube
 
