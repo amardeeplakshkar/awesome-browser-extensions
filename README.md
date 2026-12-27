@@ -75,6 +75,7 @@
 | [Dashtab](https://chromewebstore.google.com/detail/dashtab/igkakfogjgeebbfdpogffbcjeminmhic) | Free new-tab dashboard with clock, weather, to-dos and notes, no account, no ads, 10 languages |
 | [WordPress Browser Extension](https://addons.mozilla.org/firefox/addon/wordpress-browser-extension/) | Official WordPress extension that puts site shortcuts and dev tools in the toolbar, free and open source |
 | [Browlytics](https://www.browlytics.site/) | Free browser time tracker that shows where your time goes with local charts, no account, nothing uploaded |
+| [Browsevo](https://browsevo.com/) | Free Chrome extension that saves tabs and windows into workspaces with notes and tasks and restores them later, no account needed |
 
 ## Developers and YouTube
 
