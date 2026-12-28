@@ -2,19 +2,19 @@
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-blue.svg)](https://github.com/amardeeplakshkar/awesome-browser-extensions/pulls)
 [![License: CC0](https://img.shields.io/badge/license-CC0-lightgrey.svg)](https://creativecommons.org/publicdomain/zero/1.0/)
-[![Entries](https://img.shields.io/badge/entries-57-orange.svg)]()
+[![Entries](https://img.shields.io/badge/entries-58-orange.svg)]()
 
 
-> Best browser extensions: 57 useful Chrome and Firefox extensions for privacy, productivity, developers and YouTube - ad blockers, dark mode, tab managers and more. Curated, simple, and free to use - one line per entry, verified before listing.
+> Best browser extensions: 58 useful Chrome and Firefox extensions for privacy, productivity, developers and YouTube - ad blockers, dark mode, tab managers and more. Curated, simple, and free to use - one line per entry, verified before listing.
 
 
 ## Why This List
-"What extensions do you use?" is asked constantly on Reddit and X. A short, opinionated list of 57 extensions - not 300 entries - gets saved and reshared. Dead simple to maintain.
+"What extensions do you use?" is asked constantly on Reddit and X. A short, opinionated list of 58 extensions - not 300 entries - gets saved and reshared. Dead simple to maintain.
 
 
 ## Contents
 - [Privacy and Safety](#privacy-and-safety) - 14 extensions for ad blocking, privacy and safe browsing
-- [Productivity](#productivity) - 35 extensions for tabs, notes, writing and focus
+- [Productivity](#productivity) - 36 extensions for tabs, notes, writing and focus
 - [Developers and YouTube](#developers-and-youtube) - 8 extensions for developers and YouTube
 - [Related Lists](#related-lists)
 - [Contributing](#contributing)
@@ -78,6 +78,7 @@
 | [Browsevo](https://browsevo.com/) | Free Chrome extension that saves tabs and windows into workspaces with notes and tasks and restores them later, no account needed |
 | [Shiye](https://shiye.app/en/) | Free open-source Chrome extension that full-text searches pages you saved, all stored locally with no account |
 | [BlockDistraction](https://blockdistraction.com/) | Block distracting sites with 10 free rules, Strict Mode and 25-minute focus sessions, no account |
+| [AI Chat Vault](https://chromewebstore.google.com/detail/save-chatgpt-claude-gemin/gbcnkembjeagdimibonhlbebeaggnebo) | Save ChatGPT, Claude and Gemini chats locally and export to Markdown, JSON and PDF, free with no account |
 
 ## Developers and YouTube
 
