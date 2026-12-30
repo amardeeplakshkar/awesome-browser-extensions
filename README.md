@@ -2,19 +2,19 @@
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-blue.svg)](https://github.com/amardeeplakshkar/awesome-browser-extensions/pulls)
 [![License: CC0](https://img.shields.io/badge/license-CC0-lightgrey.svg)](https://creativecommons.org/publicdomain/zero/1.0/)
-[![Entries](https://img.shields.io/badge/entries-59-orange.svg)]()
+[![Entries](https://img.shields.io/badge/entries-60-orange.svg)]()
 
 
-> Best browser extensions: 59 useful Chrome and Firefox extensions for privacy, productivity, developers and YouTube - ad blockers, dark mode, tab managers and more. Curated, simple, and free to use - one line per entry, verified before listing.
+> Best browser extensions: 60 useful Chrome and Firefox extensions for privacy, productivity, developers and YouTube - ad blockers, dark mode, tab managers and more. Curated, simple, and free to use - one line per entry, verified before listing.
 
 
 ## Why This List
-"What extensions do you use?" is asked constantly on Reddit and X. A short, opinionated list of 59 extensions - not 300 entries - gets saved and reshared. Dead simple to maintain.
+"What extensions do you use?" is asked constantly on Reddit and X. A short, opinionated list of 60 extensions - not 300 entries - gets saved and reshared. Dead simple to maintain.
 
 
 ## Contents
 - [Privacy and Safety](#privacy-and-safety) - 14 extensions for ad blocking, privacy and safe browsing
-- [Productivity](#productivity) - 36 extensions for tabs, notes, writing and focus
+- [Productivity](#productivity) - 37 extensions for tabs, notes, writing and focus
 - [Developers and YouTube](#developers-and-youtube) - 9 extensions for developers and YouTube
 - [Related Lists](#related-lists)
 - [Contributing](#contributing)
@@ -79,6 +79,7 @@
 | [Shiye](https://shiye.app/en/) | Free open-source Chrome extension that full-text searches pages you saved, all stored locally with no account |
 | [BlockDistraction](https://blockdistraction.com/) | Block distracting sites with 10 free rules, Strict Mode and 25-minute focus sessions, no account |
 | [AI Chat Vault](https://chromewebstore.google.com/detail/save-chatgpt-claude-gemin/gbcnkembjeagdimibonhlbebeaggnebo) | Save ChatGPT, Claude and Gemini chats locally and export to Markdown, JSON and PDF, free with no account |
+| [Honestly](https://chromewebstore.google.com/detail/honestly/mjnniilmpkfkkeadhkcdakibbpmpaehl) | Free Chrome extension that shows real Reddit, TikTok, YouTube and Instagram opinions about a product on the shop page, with ads and sponsored posts labelled |
 
 ## Developers and YouTube
 
