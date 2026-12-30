@@ -96,16 +96,16 @@
 
 ## Related Lists
 
-- [Awesome Free LLM APIs](https://github.com/amardeeplakshkar/awesome-free-llm-apis) - best free LLM APIs
-- [Awesome AI Agents](https://github.com/amardeeplakshkar/awesome-ai-agents) - AI coding agents
-- [Awesome Free AI Tools](https://github.com/amardeeplakshkar/awesome-free-ai-tools) - free AI tools
-- [Awesome No-Signup Tools](https://github.com/amardeeplakshkar/awesome-no-signup-tools) - free tools with no account
-- [Awesome Free Dev Tools](https://github.com/amardeeplakshkar/awesome-free-dev-tools) - free developer tools
-- [Awesome Free Design Resources](https://github.com/amardeeplakshkar/awesome-free-design-resources) - free photos, icons and fonts
-- [Awesome Claude Code Agent Skills](https://github.com/amardeeplakshkar/awesome-claude-code-agent-skills) - agent skills for Claude Code
-- [Awesome Remote Coding Agents](https://github.com/amardeeplakshkar/awesome-remote-coding-agents) - control coding agents from your phone
-- [Awesome Agent Browser Tools](https://github.com/amardeeplakshkar/awesome-agent-browser-tools) - browser tools for AI agents
-- [Awesome Open-Source Alternatives](https://github.com/amardeeplakshkar/awesome-open-source-alternatives) - open-source alternatives to paid software
+- [Awesome Free LLM APIs](https://github.com/amardeeplakshkar/awesome-free-llm-apis) - 60 free LLM API providers
+- [Awesome AI Agents](https://github.com/amardeeplakshkar/awesome-ai-agents) - 52 AI coding agents
+- [Awesome Free AI Tools](https://github.com/amardeeplakshkar/awesome-free-ai-tools) - 70 free AI tools
+- [Awesome No-Signup Tools](https://github.com/amardeeplakshkar/awesome-no-signup-tools) - 200 free tools with no account
+- [Awesome Free Dev Tools](https://github.com/amardeeplakshkar/awesome-free-dev-tools) - 97 free developer tools
+- [Awesome Free Design Resources](https://github.com/amardeeplakshkar/awesome-free-design-resources) - 47 free design resources
+- [Awesome Claude Code Agent Skills](https://github.com/amardeeplakshkar/awesome-claude-code-agent-skills) - 80 agent skills for Claude Code
+- [Awesome Remote Coding Agents](https://github.com/amardeeplakshkar/awesome-remote-coding-agents) - 64 tools to control coding agents from your phone
+- [Awesome Agent Browser Tools](https://github.com/amardeeplakshkar/awesome-agent-browser-tools) - 53 browser tools for AI agents
+- [Awesome Open-Source Alternatives](https://github.com/amardeeplakshkar/awesome-open-source-alternatives) - 57 open-source alternatives to paid software
 
 ## Contributing
 See CONTRIBUTING.md. The short version: fork this repo, add your entry as one line in the right table, open a pull request. Rules: the extension must be free, popular, and actually useful. No trial-only extensions. One entry per extension.
