@@ -58,7 +58,6 @@
 | [Bookmark Buddy](https://chromewebstore.google.com/detail/bookmark-buddy/feljopjckadjhgiaaigapblafbibjkji) | Chrome extension that tidies bookmarks into folders with an on-device Gemma model, no accounts or tracking |
 | [Ripply Notes](https://ripplynotes.com/) | Chrome extension for sticky notes and highlights on ChatGPT, Claude and Gemini chats, free with no account needed |
 | [Markdown Web Clipper](https://markdownwebclipper.com) | Save any page as clean Markdown for Obsidian and notes, free and open source |
-| [mituan Manuscript Tracker](https://tracker.eonmaze.com/) | Checks journal submission systems (ScholarOne, Editorial Manager, OpenReview and more) in the background and notifies you when a paper's status changes; free, no account |
 | [Free Game Claimer](https://github.com/spin311/epic-free-games-claim) | Free open-source Chrome and Firefox extension that claims free games from Epic, Steam, GOG, IndieGala and Prime Gaming for you |
 | [ForwardTree](https://github.com/1vcian/ForwardTree) | Forward button that remembers every history branch, free and open source on Chrome and Firefox |
 | [Markdrop](https://markdrop.krayr.io/) | Free Chrome side panel for clean Markdown, screenshots, tab recording and images, no account |
@@ -81,6 +80,7 @@
 | [BlockDistraction](https://blockdistraction.com/) | Block distracting sites with 10 free rules, Strict Mode and 25-minute focus sessions, no account |
 | [AI Chat Vault](https://chromewebstore.google.com/detail/save-chatgpt-claude-gemin/gbcnkembjeagdimibonhlbebeaggnebo) | Save ChatGPT, Claude and Gemini chats locally and export to Markdown, JSON and PDF, free with no account |
 | [Honestly](https://chromewebstore.google.com/detail/honestly/mjnniilmpkfkkeadhkcdakibbpmpaehl) | Free Chrome extension that shows real Reddit, TikTok, YouTube and Instagram opinions about a product on the shop page, with ads and sponsored posts labelled |
+| [mituan Manuscript Tracker](https://tracker.eonmaze.com/) | Checks journal submission systems (ScholarOne, Editorial Manager, OpenReview and more) in the background and notifies you when a paper's status changes; free, no account |
 
 ## Developers and YouTube
 
