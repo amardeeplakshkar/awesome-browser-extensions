@@ -2,20 +2,20 @@
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-blue.svg)](https://github.com/amardeeplakshkar/awesome-browser-extensions/pulls)
 [![License: CC0](https://img.shields.io/badge/license-CC0-lightgrey.svg)](https://creativecommons.org/publicdomain/zero/1.0/)
-[![Entries](https://img.shields.io/badge/entries-61-orange.svg)]()
+[![Entries](https://img.shields.io/badge/entries-63-orange.svg)]()
 
 
-> Best browser extensions: 61 useful Chrome and Firefox extensions for privacy, productivity, developers and YouTube - ad blockers, dark mode, tab managers and more. Curated, simple, and free to use - one line per entry, verified before listing.
+> Best browser extensions: 63 useful Chrome and Firefox extensions for privacy, productivity, developers and YouTube - ad blockers, dark mode, tab managers and more. Curated, simple, and free to use - one line per entry, verified before listing.
 
 
 ## Why This List
-"What extensions do you use?" is asked constantly on Reddit and X. A short, opinionated list of 61 extensions - not 300 entries - gets saved and reshared. Dead simple to maintain.
+"What extensions do you use?" is asked constantly on Reddit and X. A short, opinionated list of 63 extensions - not 300 entries - gets saved and reshared. Dead simple to maintain.
 
 
 ## Contents
-- [Privacy and Safety](#privacy-and-safety) - 14 extensions for ad blocking, privacy and safe browsing
+- [Privacy and Safety](#privacy-and-safety) - 15 extensions for ad blocking, privacy and safe browsing
 - [Productivity](#productivity) - 38 extensions for tabs, notes, writing and focus
-- [Developers and YouTube](#developers-and-youtube) - 9 extensions for developers and YouTube
+- [Developers and YouTube](#developers-and-youtube) - 10 extensions for developers and YouTube
 - [Related Lists](#related-lists)
 - [Contributing](#contributing)
 - [License](#license)
@@ -38,6 +38,7 @@
 | [ClearCart](https://clearcart.org/) | Free Chrome, Firefox and Edge extension that hides fake-brand junk listings on Amazon and Walmart search, with the reason shown |
 | [BlurPaste](https://chromewebstore.google.com/detail/hlndkjeilndhjaiklghkkohplbijoijm) | Free Chrome extension that blurs sensitive parts of a page on calls and masks names, emails and API keys locally before pasting into AI chats |
 | [PageVeil](https://pageveil.net/) | Free Chrome, Edge and Firefox extension that blurs, hides or replaces sensitive data on live pages before screen shares and recordings |
+| [TraceMate](https://explainmate.app/tracemate/) | Free local privacy extension that blocks trackers and session recording, masks cards and passwords in AI chats and blurs details on video calls, no account, zero telemetry |
 
 
 ## Productivity
@@ -96,6 +97,7 @@
 | [YT Transcript Export](https://microsoftedge.microsoft.com/addons/detail/glplffbabkidmgboinalcdjelenheall) | Export a YouTube video's existing captions as TXT, Markdown, SRT or VTT, locally with no account or upload; free for single videos (Edge) |
 | [FilterTube](https://filtertube.in/) | Free YouTube ad blocker and content filter that blocks channels, keywords and Shorts, no account, open source |
 | [BaitBuster](https://baitbuster.app/) | Answers the question in a clickbait YouTube title in a sentence or two, before you click; free to install and to read answers already made, a new one needs your own OpenRouter key or a $15 pass |
+| [FixReady](https://fixready.shipdockhq.com) | Free Chrome extension that turns browser errors into copy-ready prompts for Cursor, Claude Code and Codex, with local redaction of secrets |
 
 ## Related Lists
 
