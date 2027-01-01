@@ -2,19 +2,19 @@
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-blue.svg)](https://github.com/amardeeplakshkar/awesome-browser-extensions/pulls)
 [![License: CC0](https://img.shields.io/badge/license-CC0-lightgrey.svg)](https://creativecommons.org/publicdomain/zero/1.0/)
-[![Entries](https://img.shields.io/badge/entries-63-orange.svg)]()
+[![Entries](https://img.shields.io/badge/entries-66-orange.svg)]()
 
 
-> Best browser extensions: 63 useful Chrome and Firefox extensions for privacy, productivity, developers and YouTube - ad blockers, dark mode, tab managers and more. Curated, simple, and free to use - one line per entry, verified before listing.
+> Best browser extensions: 66 useful Chrome and Firefox extensions for privacy, productivity, developers and YouTube - ad blockers, dark mode, tab managers and more. Curated, simple, and free to use - one line per entry, verified before listing.
 
 
 ## Why This List
-"What extensions do you use?" is asked constantly on Reddit and X. A short, opinionated list of 63 extensions - not 300 entries - gets saved and reshared. Dead simple to maintain.
+"What extensions do you use?" is asked constantly on Reddit and X. A short, opinionated list of 66 extensions - not 300 entries - gets saved and reshared. Dead simple to maintain.
 
 
 ## Contents
-- [Privacy and Safety](#privacy-and-safety) - 15 extensions for ad blocking, privacy and safe browsing
-- [Productivity](#productivity) - 38 extensions for tabs, notes, writing and focus
+- [Privacy and Safety](#privacy-and-safety) - 16 extensions for ad blocking, privacy and safe browsing
+- [Productivity](#productivity) - 40 extensions for tabs, notes, writing and focus
 - [Developers and YouTube](#developers-and-youtube) - 10 extensions for developers and YouTube
 - [Related Lists](#related-lists)
 - [Contributing](#contributing)
@@ -39,6 +39,7 @@
 | [BlurPaste](https://chromewebstore.google.com/detail/hlndkjeilndhjaiklghkkohplbijoijm) | Free Chrome extension that blurs sensitive parts of a page on calls and masks names, emails and API keys locally before pasting into AI chats |
 | [PageVeil](https://pageveil.net/) | Free Chrome, Edge and Firefox extension that blurs, hides or replaces sensitive data on live pages before screen shares and recordings |
 | [TraceMate](https://explainmate.app/tracemate/) | Free local privacy extension that blocks trackers and session recording, masks cards and passwords in AI chats and blurs details on video calls, no account, zero telemetry |
+| [Unshortlink](https://unshortlink.com) | Free Chrome, Firefox and Edge extension that expands shortened links and traces every redirect hop before you click, no account |
 
 
 ## Productivity
@@ -82,6 +83,8 @@
 | [AI Chat Vault](https://chromewebstore.google.com/detail/save-chatgpt-claude-gemin/gbcnkembjeagdimibonhlbebeaggnebo) | Save ChatGPT, Claude and Gemini chats locally and export to Markdown, JSON and PDF, free with no account |
 | [Honestly](https://chromewebstore.google.com/detail/honestly/mjnniilmpkfkkeadhkcdakibbpmpaehl) | Free Chrome extension that shows real Reddit, TikTok, YouTube and Instagram opinions about a product on the shop page, with ads and sponsored posts labelled |
 | [mituan Manuscript Tracker](https://tracker.eonmaze.com/) | Checks journal submission systems (ScholarOne, Editorial Manager, OpenReview and more) in the background and notifies you when a paper's status changes; free, no account |
+| [MemoTab](https://www.memotab.space/) | Free local-first new-tab workspace with Markdown notes, kanban boards, Pomodoro timer and site blocker, no account |
+| [Ideafex](https://ideafex.si/browser-extension) | Free web clipper that saves selected text, screenshots and links to a searchable wall, works offline, no ads |
 
 ## Developers and YouTube
 
