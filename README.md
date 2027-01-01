@@ -2,20 +2,20 @@
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-blue.svg)](https://github.com/amardeeplakshkar/awesome-browser-extensions/pulls)
 [![License: CC0](https://img.shields.io/badge/license-CC0-lightgrey.svg)](https://creativecommons.org/publicdomain/zero/1.0/)
-[![Entries](https://img.shields.io/badge/entries-66-orange.svg)]()
+[![Entries](https://img.shields.io/badge/entries-67-orange.svg)]()
 
 
-> Best browser extensions: 66 useful Chrome and Firefox extensions for privacy, productivity, developers and YouTube - ad blockers, dark mode, tab managers and more. Curated, simple, and free to use - one line per entry, verified before listing.
+> Best browser extensions: 67 useful Chrome and Firefox extensions for privacy, productivity, developers and YouTube - ad blockers, dark mode, tab managers and more. Curated, simple, and free to use - one line per entry, verified before listing.
 
 
 ## Why This List
-"What extensions do you use?" is asked constantly on Reddit and X. A short, opinionated list of 66 extensions - not 300 entries - gets saved and reshared. Dead simple to maintain.
+"What extensions do you use?" is asked constantly on Reddit and X. A short, opinionated list of 67 extensions - not 300 entries - gets saved and reshared. Dead simple to maintain.
 
 
 ## Contents
 - [Privacy and Safety](#privacy-and-safety) - 16 extensions for ad blocking, privacy and safe browsing
 - [Productivity](#productivity) - 40 extensions for tabs, notes, writing and focus
-- [Developers and YouTube](#developers-and-youtube) - 10 extensions for developers and YouTube
+- [Developers and YouTube](#developers-and-youtube) - 11 extensions for developers and YouTube
 - [Related Lists](#related-lists)
 - [Contributing](#contributing)
 - [License](#license)
