@@ -101,6 +101,7 @@
 | [FilterTube](https://filtertube.in/) | Free YouTube ad blocker and content filter that blocks channels, keywords and Shorts, no account, open source |
 | [BaitBuster](https://baitbuster.app/) | Answers the question in a clickbait YouTube title in a sentence or two, before you click; free to install and to read answers already made, a new one needs your own OpenRouter key or a $15 pass |
 | [FixReady](https://fixready.shipdockhq.com) | Free Chrome extension that turns browser errors into copy-ready prompts for Cursor, Claude Code and Codex, with local redaction of secrets |
+| [Fullscreen Anywhere](https://fullscreenanywhere.com/) | Expand web videos to fill the browser window while keeping other apps visible; free tier for YouTube |
 
 ## Related Lists
 
